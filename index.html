@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- FONT PLUS JAKARTA SANS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
+        rel="stylesheet">
+    <!-- FIM -->
+
+    <!-- FAVICON  -->
+    <link rel="shortcut icon" href="assets/favicon/gamepad-img.png" type="image/x-icon">
+    <!-- FIM -->
+
+    <!-- CSS  -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- FIM -->
+
+    <!-- SCRIPT  -->
+    <script src="assets/js/script.js" defer></script>
+    <!-- FIM -->
+    <title>Jokenpô Gamer</title>
+</head>
+
+<body>
+    <header>
+        <div class="container-limiter">
+            <img src="assets/image/gamepad.png" alt="icon-gamepad-header">
+            <h1>Jokenpô</h1>
+        </div>
+    </header>
+
+    <main>
+        <div class="container-limiter">
+
+            <!-- PONTUAÇÕES -->
+            <div class="score-container">
+                <div class="box-player">
+                    <h3>jogador</h3>
+                    <p class="player-score">0</p>
+                </div>
+
+                <div class="box-player">
+                    <h3>empates</h3>
+                    <p class="draw">0</p>
+                </div>
+
+                <div class="box-player">
+                    <h3>máquina</h3>
+                    <p class="computer">0</p>
+                </div>
+            </div>
+            <!-- FIM -->
+
+            <!-- JOGADOR VS MÁQUINA -->
+            <div class="player-computer">
+                <div class="container-player-computer">
+                    <div class="player">
+                        <div class="player-left">
+                            <img class="icon-left" src="assets/image/left.png" alt="mão-esquerda">
+                        </div>
+                        <p>você</p>
+                    </div>
+                    <span class="vs">VS</span>
+                    <div class="machine">
+                        <div class="machine-right">
+                            <img class="icon-right" src="assets/image/right.png" alt="mão-direita">
+                        </div>
+                        <p>máquina</p>
+                    </div>
+                </div>
+
+            </div>
+            <!-- FIM -->
+
+            <div class="result"></div>
+
+            <!-- OPÇÕES PEDRA, PAPEL E TESOURA -->
+            <div class="choices-container">
+                <h3>faça sua jogada</h3>
+                <div class="game-options">
+                    <button class="stone">
+                        <img src="assets/image/stone.png" alt="pedra">
+                        pedra
+                    </button>
+
+                    <button class="paper">
+                        <img src="assets/image/file.png" alt="papel">
+                        papel
+                    </button>
+
+                    <button class="scissors">
+                        <img src="assets/image/scissors.png" alt="tesoura">
+                        tesoura
+                    </button>
+                </div>
+            </div>
+            <!-- FIM -->
+        </div>
+    </main>
+</body>
+
+</html>
